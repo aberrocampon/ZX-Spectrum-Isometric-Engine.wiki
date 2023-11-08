@@ -34,4 +34,4 @@ Note: These clock cycle measures have been taken using z88dk-gdb debugger with t
 
 ---
 
-Conclusion the frame rate obtained in this state is too low and it is necessary to apply optimizations to every of the functional blocks implemented and above all of them it is very necesary an optimization of the physic engine, the update of the graphic sprites and the ordering of reference coordinates.
+*Conclusion*: the frame rate obtained in this state is too low and it is necessary to apply optimizations to every of the functional blocks implemented and above all of them it is very necesary an optimization of the physic engine, the update of the graphic sprites and the ordering of reference coordinates.
