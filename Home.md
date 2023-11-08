@@ -2,7 +2,10 @@ Welcome to the ZX-Spectrum-Isometric-Engine wiki!
 
 Annotations at different significant stages of the development:
 
-Commit: 070bed119e6f5b76d46306d3c3ceef8b5902a43f
+---
+
+*Commit: 070bed119e6f5b76d46306d3c3ceef8b5902a43f*
+
 Functionality implemented:
 * physic engine: simulating gravity, elastic collisions, friction. Based on solid contention boxes.
 * Drawing ordering of isometric objects based on only one reference coordinate (center of contention box used by physic engine). This drawing order allows to implement the known painter algorithm in order to represent the objects and hide the furthest objests behind the closest ones.
@@ -28,5 +31,7 @@ Distribution of clock cycles elapsed per frame update by the different functiona
 * Display buffer update from second virtual buffer: 90000 clock cycles
 
 Note: These clock cycle measures have been taken using z88dk-gdb debugger with trace mode active and using the demo map and objects coded with this commit (070bed119e6f5b76d46306d3c3ceef8b5902a43f).
+
+---
 
 Conclusion the frame rate obtained in this state is too low and it is necessary to apply optimizations to every of the functional blocks implemented and above all of them it is very necesary an optimization of the physic engine, the update of the graphic sprites and the ordering of reference coordinates.
